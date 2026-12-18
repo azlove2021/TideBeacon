@@ -23,7 +23,7 @@
 - [开发设计、素材工艺与导出步骤](docs/DEVELOPMENT-DESIGN.md)
 - [版本测试记录与已知边界](docs/QA.md)
 - [素材来源与许可](docs/CREDITS.md)
-- [下载可重建的 Godot 工程源码](https://github.com/azlove2021/TideBeacon/releases/download/v1.0.0-preview/TideBeacon-1.0.0-Source.zip)
+- [在版本页下载可重建的 Godot 工程源码](https://github.com/azlove2021/TideBeacon/releases)
 
 源码附带已生成的模型与音频。直接用 Godot 4.7.2 导入 `game/project.godot` 并按 F5 即可，不必先执行美术工具。
 
